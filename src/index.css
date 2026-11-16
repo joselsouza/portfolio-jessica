@@ -234,8 +234,8 @@ a.text:hover {
   grid-column: 2;
 }
 .home__hello {
-  font-size: 100px;
-  line-height: 118px;
+  font-size: 80px;
+  line-height: 90px;
   letter-spacing: -2px;
 }
 .home__subtitle {
@@ -348,6 +348,19 @@ a.text:hover {
 }
 .topic__btn:hover .topic__name {
   background: rgb(215, 215, 215);
+}
+.topic__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.topic__sub {
+  padding-left: 4px;
+  font-family: var(--body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.2;
 }
 .topic__icon {
   position: relative;
