@@ -16,27 +16,22 @@ export default function Contato() {
   }
 
   return (
-    <section className="page contato">
+    <section className="contato">
       <div className="container contato__grid">
-        <div className="contato__info">
-          <h1 className="title-lg">Contato</h1>
-          <p className="text">Conheça mais sobre mim e meu trabalho!</p>
+        <div className="contato__info" data-reveal>
+          <h1 className="h-xl">Contato</h1>
+          <p>Conheça mais sobre mim e meu trabalho!</p>
 
-          <p className="title-sm contato__label">Telefone</p>
-          <a href={profile.phoneHref} className="text">
+          <p className="contato__label">Telefone</p>
+          <a href={profile.phoneHref} target="_blank" rel="noreferrer" title="Conversar no WhatsApp">
             {profile.phone}
           </a>
 
-          <p className="title-sm contato__label">Email</p>
-          <a href={`mailto:${profile.email}`} className="text">
-            {profile.email}
-          </a>
-          <a href={`mailto:${profile.emailAlt}`} className="text">
-            {profile.emailAlt}
-          </a>
+          <p className="contato__label">Email</p>
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
         </div>
 
-        <form className="form" onSubmit={onSubmit}>
+        <form className="form" onSubmit={onSubmit} data-reveal style={{ '--d': '90ms' }}>
           <label className="field">
             <span>Nome</span>
             <input name="nome" type="text" autoComplete="given-name" />
@@ -57,10 +52,12 @@ export default function Contato() {
             <span>Mensagem</span>
             <textarea name="mensagem" />
           </label>
-          <button type="submit" className="circle circle--yellow form__send">
-            Enviar
-          </button>
-          {sent && <p className="form__ok">Mensagem pronta no seu e-mail!</p>}
+          <div className="form__foot">
+            <button type="submit" className="btn">
+              Enviar
+            </button>
+            {sent && <p className="form__ok">Mensagem pronta no seu e-mail!</p>}
+          </div>
         </form>
       </div>
     </section>

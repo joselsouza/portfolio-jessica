@@ -1,33 +1,31 @@
 import { profile } from '../data'
+import { LinkedinIcon } from './Icons'
 
 const links = [
+  { to: '/materias', label: 'Matérias' },
   { to: '/curriculo', label: 'Currículo' },
-  { to: '/projetos', label: 'Projetos' },
   { to: '/contato', label: 'Contato' },
 ]
 
 export default function Header({ route }) {
   return (
     <header className="header">
-      <a href="#/" className="logo" aria-label="Início">
-        <span className="logo__dot" aria-hidden="true" />
-        <span className="logo__text">
-          <span className="logo__name">{profile.name}</span>
-          <span className="logo__role">{profile.role}</span>
-        </span>
-      </a>
+      <div className="header__inner">
+        <a href="#/" className="brand">
+          {profile.displayName}
+        </a>
 
-      <nav className="menu" aria-label="Menu do site">
-        <ul>
+        <nav className="menu" aria-label="Menu do site">
           {links.map((l) => (
-            <li key={l.to}>
-              <a href={`#${l.to}`} className={route === l.to ? 'is-active' : ''}>
-                {l.label}
-              </a>
-            </li>
+            <a key={l.to} href={`#${l.to}`} className={route === l.to ? 'is-active' : ''}>
+              {l.label}
+            </a>
           ))}
-        </ul>
-      </nav>
+          <a href={profile.linkedin} target="_blank" rel="noreferrer" className="in-badge" aria-label="LinkedIn">
+            <LinkedinIcon />
+          </a>
+        </nav>
+      </div>
     </header>
   )
 }

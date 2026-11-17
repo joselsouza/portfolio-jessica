@@ -1,51 +1,60 @@
 import { education, experiences } from '../data'
 
+const d = (ms) => ({ '--d': `${ms}ms` })
+
 export default function Curriculo() {
-  const half = Math.ceil(education.length / 2)
-  const eduCols = [education.slice(0, half), education.slice(half)]
-
   return (
-    <section className="page curriculo">
-      <div className="container">
-        <h2 className="title-md">Experiência profissional</h2>
+    <>
+      <section className="cv">
+        <div className="container">
+          <h1 className="h-xl" data-reveal>
+            Experiência profissional
+          </h1>
 
-        <div className="exp-grid">
-          {experiences.map((exp) => (
-            <article key={exp.title} className="exp">
-              <h3 className="title-sm">{exp.title}</h3>
-              <p className="exp__dates">
-                {exp.periods.map((p, i) => (
-                  <span key={p}>
-                    {i > 0 && ' | '}
-                    <span className="nowrap">{p}</span>
-                  </span>
-                ))}
-              </p>
-              <ul className="exp__list text">
-                {exp.bullets.map((b) => (
-                  <li key={b}>- {b}</li>
-                ))}
-              </ul>
-            </article>
-          ))}
-        </div>
-
-        <h2 className="title-md edu-title">Educação</h2>
-
-        <div className="edu-grid">
-          {eduCols.map((col, i) => (
-            <div key={i} className="edu-col">
-              {col.map((e) => (
-                <article key={e.school} className="edu">
-                  <h3 className="title-sm">{e.school}</h3>
-                  <p className="text">{e.course}</p>
+          <div className="cv__list">
+            {experiences.map((exp, i) => {
+              const [role, company] = exp.title.split(' - ')
+              return (
+                <article key={exp.title} className="exp" data-reveal style={d(i * 70)}>
+                  <div className="exp__head">
+                    <h2 className="h-md">{role}</h2>
+                    <p className="exp__company">{company}</p>
+                    <p className="exp__dates">
+                      {exp.periods.map((p, j) => (
+                        <span key={p}>
+                          {j > 0 && ' | '}
+                          <span className="nowrap">{p}</span>
+                        </span>
+                      ))}
+                    </p>
+                  </div>
+                  <ul className="exp__list">
+                    {exp.bullets.map((b) => (
+                      <li key={b}>{b}</li>
+                    ))}
+                  </ul>
                 </article>
-              ))}
-            </div>
-          ))}
+              )
+            })}
+          </div>
         </div>
-      </div>
-      <hr className="divider" />
-    </section>
+      </section>
+
+      <section className="faixa faixa--edu">
+        <div className="container">
+          <h2 className="h-xl" data-reveal>
+            Educação
+          </h2>
+          <div className="edu-grid">
+            {education.map((e, j) => (
+              <article key={e.school} className="edu" data-reveal style={d(j * 60)}>
+                <h3 className="h-sm">{e.school}</h3>
+                <p>{e.course}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
   )
 }

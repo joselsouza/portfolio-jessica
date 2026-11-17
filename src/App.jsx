@@ -3,20 +3,26 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import Curriculo from './pages/Curriculo'
-import Projetos from './pages/Projetos'
+import Materias from './pages/Materias'
 import Contato from './pages/Contato'
+import { useReveal } from './useReveal'
 
-// Rotas por hash (#/curriculo, #/projetos...) para funcionar em qualquer hospedagem estática.
+// Rotas por hash (#/materias, #/curriculo...) para funcionar em qualquer hospedagem estática.
+// #/materias/<veículo> abre a página já filtrada (ex.: #/materias/extra).
 const pages = {
-  '/': { el: Home, title: 'Jornalista | Jornalismo' },
-  '/curriculo': { el: Curriculo, title: 'Currículo | Portfólio' },
-  '/projetos': { el: Projetos, title: 'Projetos | Portfólio' },
-  '/contato': { el: Contato, title: 'Contato | Portfólio' },
+  '/': { el: Home, title: 'Jornalista' },
+  '/materias': { el: Materias, title: 'Matérias' },
+  '/curriculo': { el: Curriculo, title: 'Currículo' },
+  '/contato': { el: Contato, title: 'Contato' },
 }
+const aliases = { '/projetos': '/materias' }
 
 const getRoute = () => {
-  const r = window.location.hash.replace(/^#/, '') || '/'
-  return pages[r] ? r : '/'
+  const raw = window.location.hash.replace(/^#/, '') || '/'
+  const [, first = '', param = ''] = raw.split('/')
+  let path = '/' + first
+  path = aliases[path] || path
+  return pages[path] ? { path, param } : { path: '/', param: '' }
 }
 
 export default function App() {
@@ -32,15 +38,17 @@ export default function App() {
   }, [])
 
   useEffect(() => {
-    document.title = `${pages[route].title} | Jéssica Souza`
-  }, [route])
+    document.title = `${pages[route.path].title} | Jéssica Souza`
+  }, [route.path])
 
-  const Page = pages[route].el
+  useReveal(route.path)
+
+  const Page = pages[route.path].el
   return (
     <div className="site">
-      <Header route={route} />
-      <main key={route} className="fade">
-        <Page />
+      <Header route={route.path} />
+      <main key={route.path + route.param}>
+        <Page param={route.param} />
       </main>
       <Footer />
     </div>
