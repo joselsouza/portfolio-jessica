@@ -54,7 +54,7 @@ export default function Materias({ param }) {
       <section className="banda">
         <div className="container">
           <h1 className="h-xl">Matérias</h1>
-          <p>Reportagens, fotogalerias e vídeos publicados em cada veículo.</p>
+          <p>Cobertura de pautas factuais, econômicas e internacionais, além da produção de vídeos e roteiros para programas de televisão.</p>
         </div>
       </section>
 

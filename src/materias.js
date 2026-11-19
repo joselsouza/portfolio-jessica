@@ -252,7 +252,8 @@ export const materias = [
     "url": "https://oglobo.globo.com/blogs/voce-viu-essa-foto/noticia/2026/03/25/a-presenca-da-ausencia-fotografo-expoe-a-falta-dos-desaparecidos-pela-ditadura-militar-da-argentina.ghtml",
     "image": "/materias/globo-07.jpg",
     "date": "2026-03-25",
-    "desc": "Gustavo Germano registrou o antes e depois de famílias que tiveram parentes sequestrados por militares"
+    "desc": "Gustavo Germano registrou o antes e depois de famílias que tiveram parentes sequestrados por militares",
+    "highlight": true
   },
   {
     "outlet": "globo",
@@ -261,7 +262,8 @@ export const materias = [
     "url": "https://oglobo.globo.com/blogs/voce-viu-essa-foto/noticia/2026/04/02/a-fragilidade-da-inocencia-em-meio-ao-confronto-relembre.ghtml",
     "image": "/materias/globo-08.jpg",
     "date": "2026-04-02",
-    "desc": "Clique premiado da fotojornalista Márcia Foletto, do GLOBO, está prestes a completar um ano"
+    "desc": "Clique premiado da fotojornalista Márcia Foletto, do GLOBO, está prestes a completar um ano",
+    "highlight": true
   },
   {
     "outlet": "globo",
@@ -346,6 +348,33 @@ export const materias = [
     "date": "2024-02-23",
     "desc": "Conflito completa dois anos este sábado (24) com Putin novamente à ofensiva",
     "highlight": true
+  },
+  {
+    "outlet": "globo",
+    "section": "Fotogaleria",
+    "title": "No Irã, multidão se reuniu na praça de Teerã para funeral coletivo",
+    "url": "https://oglobo.globo.com/fotogalerias/noticia/2026/03/11/no-ira-multidao-se-reuniu-na-praca-de-teera-para-funeral-coletivo.ghtml",
+    "image": "/materias/globo-18.jpg",
+    "date": "2026-03-11",
+    "desc": "Rito fúnebre homenageou hoje, na capital iraniana, comandantes da Guarda Revolucionária Islâmica do Irã, comandantes do exército e civis mortos pelos bombardeios dos Estados Unidos e Israel"
+  },
+  {
+    "outlet": "globo",
+    "section": "Blog Você viu essa foto?",
+    "title": "Por trás da cobertura: fotógrafos do GLOBO relatam experiências em jogos de futebol e citam registros marcantes",
+    "url": "https://oglobo.globo.com/blogs/voce-viu-essa-foto/noticia/2026/03/24/por-tras-da-cobertura-como-e-fotografar-profissionalmente-uma-partida-de-futebol.ghtml",
+    "image": "/materias/globo-19.jpg",
+    "date": "2026-03-24",
+    "desc": "Profissionais compartilham experiências ao redor das quatro linhas com a câmera em mãos e dão dicas para novos fotógrafos"
+  },
+  {
+    "outlet": "globo",
+    "section": "Blog Você viu essa foto?",
+    "title": "Pelé surge para o mundo e torcedores vão às ruas: fotos históricas da Copa de 1958",
+    "url": "https://oglobo.globo.com/blogs/voce-viu-essa-foto/noticia/2026/06/01/pele-surge-para-o-mundo-e-torcedores-vao-as-ruas-fotos-historicas-da-copa-de-1958.ghtml",
+    "image": "/materias/globo-20.jpg",
+    "date": "2026-06-01",
+    "desc": "Título foi marcado pela goleada de 5 a 2 contra a seleção da Suécia, país sede da edição do torneio"
   },
   {
     "outlet": "futura",
