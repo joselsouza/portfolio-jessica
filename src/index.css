@@ -1,5 +1,3 @@
-/* Visual inspirado em schack-online.com: barra preta, títulos em Titillium, texto em serifa,
-   faixas de cor e matérias em cartões horizontais (imagem + texto). */
 :root {
   --black: #111;
   --ink: #111;
@@ -15,7 +13,6 @@
   --head: 'Titillium Web', 'Helvetica Neue', Arial, sans-serif;
   --body: 'Taviraj', Georgia, 'Times New Roman', serif;
 
-  /* curvas fortes: as nativas do CSS são fracas demais para movimento intencional */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
   color-scheme: light;
@@ -69,7 +66,6 @@ select {
   font: inherit;
   color: inherit;
 }
-/* toque sem atraso de duplo-toque */
 a,
 button,
 label,
@@ -107,7 +103,6 @@ main {
   margin: 0 auto;
 }
 
-/* ---------- Tipografia ---------- */
 .h-xl,
 .h-md,
 .h-sm {
@@ -131,7 +126,6 @@ main {
   white-space: nowrap;
 }
 
-/* ---------- Entrada ao rolar ---------- */
 .reveal-on [data-reveal] {
   opacity: 0;
   transform: translate3d(0, 12px, 0);
@@ -143,7 +137,6 @@ main {
   transform: none;
 }
 
-/* ---------- Barra do topo ---------- */
 .header {
   position: sticky;
   top: 0;
@@ -210,7 +203,6 @@ main {
   transform: scale(0.94);
 }
 
-/* ---------- Botões e links ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -253,7 +245,6 @@ main {
   }
 }
 
-/* ---------- Início (sobre) ---------- */
 .sobre {
   padding: 110px 0 112px;
 }
@@ -282,7 +273,7 @@ main {
 .sobre__bio {
   margin-top: 18px;
   text-align: justify;
-  hyphens: manual; /* sem hifenização automática: ela quebrava "Banking" errado */
+  hyphens: manual;
   color: var(--ink);
 }
 .sobre__actions {
@@ -292,7 +283,6 @@ main {
   margin-top: 26px;
 }
 
-/* ---------- Faixa rosa ---------- */
 .faixa {
   background: var(--pink);
   padding: 92px 0 96px;
@@ -324,7 +314,6 @@ main {
   color: var(--wine);
 }
 
-/* ---------- Matérias ---------- */
 .banda {
   background: var(--wine);
   color: var(--white);
@@ -406,7 +395,7 @@ main {
   border: 1px solid var(--black);
   border-radius: 4px;
   background: var(--white);
-  font-size: 16px; /* 16px no mínimo: o iPhone dá zoom em campos menores */
+  font-size: 16px;
   cursor: pointer;
 }
 
@@ -456,7 +445,6 @@ main {
   font-size: 30px;
   color: var(--wine);
 }
-/* etiqueta sobre a foto, como o crédito de imagem da referência */
 .mat__flag {
   position: absolute;
   left: 0;
@@ -560,7 +548,6 @@ main {
   color: var(--muted);
 }
 
-/* ---------- Currículo ---------- */
 .cv {
   padding: 90px 0 100px;
 }
@@ -624,7 +611,6 @@ main {
   color: var(--ink);
 }
 
-/* ---------- Contato ---------- */
 .contato {
   padding: 100px 0 120px;
 }
@@ -704,7 +690,6 @@ main {
   font-size: 16px;
 }
 
-/* ---------- Rodapé ---------- */
 .footer {
   background: var(--black);
   color: var(--white);
@@ -736,7 +721,6 @@ main {
   }
 }
 
-/* ---------- Responsivo ---------- */
 @media (max-width: 1000px) {
   .sobre__grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
@@ -861,7 +845,6 @@ main {
   }
 }
 
-/* movimento reduzido = menos e mais suave, não zero: mantém fades, remove deslocamento e escala */
 @media (prefers-reduced-motion: reduce) {
   .reveal-on [data-reveal] {
     transform: none;

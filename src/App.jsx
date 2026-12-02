@@ -7,8 +7,6 @@ import Materias from './pages/Materias'
 import Contato from './pages/Contato'
 import { useReveal } from './useReveal'
 
-// Rotas por hash (#/materias, #/curriculo...) para funcionar em qualquer hospedagem estática.
-// #/materias/<veículo> abre a página já filtrada (ex.: #/materias/extra).
 const pages = {
   '/': { el: Home, title: 'Jornalista' },
   '/materias': { el: Materias, title: 'Matérias' },

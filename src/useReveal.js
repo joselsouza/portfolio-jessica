@@ -1,8 +1,5 @@
 import { useEffect } from 'react'
 
-// Revela elementos com [data-reveal] quando entram na tela (opacity + translate + blur curto).
-// O estado inicial escondido só existe quando a classe `reveal-on` está no <html>
-// (ligada no main.jsx apenas se o navegador suporta IntersectionObserver).
 export function useReveal(dep) {
   useEffect(() => {
     const els = [...document.querySelectorAll('[data-reveal]:not([data-in])')]

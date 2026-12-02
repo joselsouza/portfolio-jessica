@@ -2,7 +2,6 @@ import { profile } from '../data'
 import { outlets } from '../materias'
 import { LinkedinIcon } from '../components/Icons'
 
-// --d: atraso de entrada (ms), irregular de propósito para a sequência não ficar mecânica
 const d = (ms) => ({ '--d': `${ms}ms` })
 
 export default function Home() {

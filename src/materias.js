@@ -1,6 +1,3 @@
-// Arquivo gerado a partir dos links das matérias (imagem, data e resumo vêm da própria página).
-// Para adicionar uma matéria: inclua um item com outlet, section, title, url, image, date (AAAA-MM-DD) e desc.
-
 export const outlets = [
   { id: 'globo', name: 'O Globo' },
   { id: 'extra', name: 'Jornal Extra' },

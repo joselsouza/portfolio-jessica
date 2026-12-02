@@ -12,11 +12,10 @@ const sorts = [
 ]
 
 const byDate = (dir) => (a, b) => {
-  if (!a.date || !b.date) return a.date ? -1 : b.date ? 1 : 0 // sem data vai para o fim
+  if (!a.date || !b.date) return a.date ? -1 : b.date ? 1 : 0
   return dir * a.date.localeCompare(b.date)
 }
 const sorters = {
-  // destaques do Globo.com primeiro; depois, as mais recentes
   destaques: (a, b) => (b.highlight ? 1 : 0) - (a.highlight ? 1 : 0) || byDate(-1)(a, b),
   recentes: byDate(-1),
   antigas: byDate(1),
@@ -43,7 +42,6 @@ export default function Materias({ param }) {
   function pick(id) {
     setOutlet(id)
     setVisible(PAGE)
-    // atualiza o endereço (link compartilhável) sem recarregar a página
     window.history.replaceState(null, '', id === 'todas' ? '#/materias' : `#/materias/${id}`)
   }
 
@@ -87,7 +85,6 @@ export default function Materias({ param }) {
             </label>
           </div>
 
-          {/* a chave refaz a lista (e a animação de entrada) quando o filtro ou a ordem mudam */}
           <div className="lista" key={outlet + sort}>
             {shown.map((m, i) => (
               <article key={m.url + m.title} className="mat" style={{ '--i': i % PAGE }}>

@@ -1,20 +1,16 @@
-// Todo o conteúdo do site fica aqui: para atualizar textos, matérias ou datas,
-// basta editar este arquivo.
-
 export const profile = {
   name: 'JÉSSICA SOUZA',
   displayName: 'Jéssica Souza',
   role: 'Jornalista',
   photo: '/jessica.jpg',
   phone: '(24) 99838-9342',
-  phoneHref: 'https://wa.me/5524998389342', // WhatsApp sem mensagem pré-preenchida
+  phoneHref: 'https://wa.me/5524998389342',
   email: 'jornalismojessicasouza@gmail.com',
   linkedin: 'https://www.linkedin.com/in/jessica-souza2001/',
   bio: 'Jornalista e pós-graduanda em Economia, Investimentos e Banking pela USP, com inglês avançado e experiência profissional em O Globo, BandNews FM e Canal Futura. Também colaborou com a editoria de Economia do Jornal Extra. Pesquisadora voluntária do Atlas da Notícia (2025) e integrante da primeira turma do treinamento em Agronegócio do Valor Econômico.',
   mtb: 'MTb: 0045646/RJ',
 }
 
-// Atividades de produção do Canal Futura (valem para o estágio e para o freelancer)
 const futuraBullets = [
   'Produção de reportagens',
   'Entrevistas no estúdio e externas',
@@ -22,8 +18,6 @@ const futuraBullets = [
   'Elaboração de roteiros e acompanhamento das etapas de edição',
 ]
 
-// Experiência (conforme o LinkedIn), da mais recente para a mais antiga.
-// O Globo reúne as três passagens.
 export const experiences = [
   {
     title: 'Freelancer - Canal Futura',
@@ -70,4 +64,3 @@ export const education = [
   { school: 'AFP (Agence France-Presse) e Google (2024)', course: 'Técnicas de Investigação Digital - Iniciante' },
 ]
 
-// As matérias ficam em src/materias.js

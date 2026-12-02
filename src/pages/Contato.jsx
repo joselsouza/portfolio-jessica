@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { profile } from '../data'
 
-// Sem servidor: o formulário monta um e-mail e abre o aplicativo de e-mail do visitante.
 export default function Contato() {
   const [sent, setSent] = useState(false)
 
